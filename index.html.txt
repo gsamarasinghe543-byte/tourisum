@@ -1,0 +1,13 @@
+  
+explore-sri-lanka/
+├── index.html          # single-page app: all views + modals
+├── css/style.css       # ocean blue / tropical green / sand / gold design system
+├── css/responsive.css  # mobile breakpoints
+├── js/data.js          # 25 categories, 34 sample places (real coords), 12 photos, 9-language dict
+├── js/auth.js          # demo login/register (tourist / business owner), localStorage
+├── js/search.js        # keyword, category, district, rating, price, sort, GPS distance, autocomplete
+├── js/map.js           # Leaflet + OpenStreetMap, category markers, locate, directions URLs
+├── js/gallery.js       # photo cards → linked to real places → map/directions
+├── js/business.js      # registration form + validation, demo admin queue at #/admin
+├── js/main.js          # hash router, rendering, travel planner, i18n, weather
+└── README.md           # run instructions + production roadmap
